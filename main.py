@@ -3,7 +3,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 # Read image in grayscale
-img = cv2.imread("image.jpg", cv2.IMREAD_GRAYSCALE)
+img = cv2.imread("image1.jpg", cv2.IMREAD_GRAYSCALE)
 
 # Convert image to matrix
 A = np.array(img)
